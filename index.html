@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Ambientes</title>
+
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="./src/css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Stack+Sans+Notch:wght@200..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="header">
+        <a href="">
+            <h1 class="logo">Aurora Ambientes</h1>
+        </a>
+
+        <nav class="menu">
+            <ul class="menu-desktop" id="menu-desktop">
+                <li><a href="">Cozinhas</a></li>
+                <li><a href="">Dormitórios</a></li>
+                <li><a href="">Home Office</a></li>
+                <li><a href="">Banheiros</a></li>
+                <li><a href="">Processo</a></li>
+            </ul>
+
+            <i class="fas fa-bars btn-open-menu" id="btn-open-menu"></i>
+            <ul class="menu-mobile menu-hidden" id="menu-mobile">
+                <li><i class="fas fa-times btn-close-menu" id="btn-close-menu"></i></li>
+                <li><a href="">Cozinhas</a></li>
+                <li><a href="">Dormitórios</a></li>
+                <li><a href="">Home Office</a></li>
+                <li><a href="">Banheiros</a></li>
+                <li><a href="">Processo</a></li>
+            </ul>
+        </nav>
+
+        <a href="#solicitar-orcamento" class="btn-orcamento">Solicitar Orçamento</a>
+    </header>
+
+     <main class="contain">
+        <section class="hero">
+            <h2>O design que abraça a sua história. Móveis planejados sob medida para o seu espaço.</h2>
+            <a href="">Iniciar meu projeto</a>
+        </section>
+
+        <section class="diferenciais-tecnicos">
+            <div class="container-diferencial">
+                <img src="./src/images/icons.png" alt="Icone de qualidade">
+                <h3>Qualidade Impecável</h3>
+                <p>Seleção rigorosa de matérias-primas e ferragens internacionais para garantir durabilidade e sofisticação.</p>
+            </div>
+
+            <div class="container-diferencial">
+                <img src="./src/images/icons.png" alt="Icone de qualidade">
+                <h3>Design Autoral</h3>
+                <p>Projetos exclusivos que traduzem a personalidade dos nossos clientes em cada detalhe arquitetônico.</p>
+            </div>
+
+            <div class="container-diferencial">
+                <img src="./src/images/icons.png" alt="Icone de qualidade">
+                <h3>Precisão Executiva</h3>
+                <p>Montagem técnica especializada com acabamento de marcenaria fina, respeitando cada milímetro do seu sonho.</p>
+            </div>
+        </section>
+
+        <section class="cuidadoria-ambientes">
+            <h2 class="titulo-cuidadoria">Cuidadoria de Ambientes</h2>
+            <div class="btn-ambientes">
+                <button id="btn-residencial">Residenciais</button>
+                <button id="btn-comercial">Comerciais</button>
+            </div>
+
+            <div class="container-cuidadoria ativo" id="container-residencial">
+                <div class="principal-cuidadoria">
+                    <img src="./src/images/modern luxury master bedroom.png" alt="Imagem de suíte master">
+                    <div class="sobre-item">
+                        <span>Suíte Master</span>
+                        <h3>Residência Pinheiros</h3>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="item-cuidadoria cozinhas">
+                        
+                        <div class="sobre-item">
+                            <a href="">Ver cozinhas</a>
+                        </div>
+                    </div>
+    
+                    <div class="item-cuidadoria office">
+                        <div class="sobre-item">
+                            <a href="">Ver office</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="container-cuidadoria" id="container-comercial">
+                <div class="principal-cuidadoria">
+                    <div class="sobre-item">
+                        <span>Suíte Master</span>
+                        <h3>Residência Pinheiros</h3>
+                    </div>
+                </div>
+            </div> -->
+        </section>
+
+    <!--    <section class="jornada">
+            <h2>Nossa Jornada</h2>
+
+            <div class="item-jornada">
+                <h3>Briefing</h3>
+                <p>Entendemos suas necessidades, rotina e estilo de vida para criar a base do projeto.</p>
+            </div>
+
+            <div class="item-jornada">
+                <h3>Criação</h3>
+                <p>Apresentação técnica com visualizações realistas e escolha cuidadosa de materiais.</p>
+            </div>
+
+            <div class="item-jornada">
+                <h3>Execução</h3>
+                <p>Fabricação de alta precisão e montagem com acompanhamento técnico exclusivo.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>Aura Ambientes</h2>
+        <div class="contatos-termos">
+            <a href="">Instagram</a>
+            <a href="">Privacidade</a>
+            <a href="">Termos</a>
+            <a href="">Trabalhe Conosco</a>
+        </div>
+        <p>© 2024 ESTUDIO Mobiliário de Alto Padrão. Todos os direitos reservados.reservados</p>
+    </footer> -->
+</body>
+
+</html>

@@ -1,0 +1,280 @@
+body {
+    max-width: 1440px;
+    margin: 0 auto;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    font-family: 'Gelasio', sans-serif;
+    background-color: #E5E2DD;
+}
+
+.header .logo {
+    font-family: 'Stack Sans Notch', sans-serif;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.header .menu-desktop {
+    display: flex;
+    gap: 40px;
+}
+
+.header .menu-desktop a {
+    color: #4a4238;
+    font-size: 0.8em;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: 0.8s;
+}
+
+.header .menu-desktop a:hover {
+    color: #a67c52;
+}
+
+.header .btn-open-menu {
+    display: none;
+    color: #4a4238;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+.header .menu-mobile {
+    background-color: #4A4238;
+    height: 100vh;
+    width: 50%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 30px;
+}
+
+.header .menu-mobile li {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.header .menu-mobile li:first-child {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ffffff;
+}
+
+.header .menu-mobile .btn-close-menu {
+    color: #ffffff;
+    font-size: 1.1em;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.header .menu-mobile a {
+    color: #ffffff;
+    font-size: 0.8em;
+    font-weight: 500;
+    padding: 5px;
+    text-transform: uppercase;
+    transition: 0.8s;
+}
+
+.menu-hidden {
+    display: none;
+}
+
+.menu-visible {
+    display: block;
+}
+
+.header .btn-orcamento {
+    color: #ffffff;
+    background-color: #a67c52;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: 0.8s;
+}
+
+.header .btn-orcamento:hover {
+    background-color: #4a4238;
+}
+
+.hero {
+    background: url(../images/architectural\ room.png) no-repeat center center;
+    background-size: cover;
+    background-color: #00000047;
+    background-blend-mode: multiply;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.4em;
+    line-height: 1.2em;
+    max-width: 700px;
+}
+
+.hero a {
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #a67c52;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    padding: 10px 30px;
+    border-radius: 5px;
+    transition: 0.8s;
+}
+
+.hero a:hover {
+    background-color: #4a4238;
+}
+
+.diferenciais-tecnicos {
+    padding: 80px 30px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.diferenciais-tecnicos .container-diferencial {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    color: #4a4238;
+}
+
+.diferenciais-tecnicos .container-diferencial img {
+    max-width: 120px;
+}
+
+.diferenciais-tecnicos .container-diferencial:nth-child(2) img {
+    transform: rotate(90deg);
+}
+
+.diferenciais-tecnicos .container-diferencial:nth-child(3) img {
+    transform: rotate(180deg);
+}
+
+.diferenciais-tecnicos .container-diferencial h3 {
+    font-size: 1.2em;
+}
+
+.diferenciais-tecnicos .container-diferencial p {
+    font-size: 0.8em;
+    line-height: 2em;
+    max-width: 250px;
+}
+
+.cuidadoria-ambientes {
+    display: grid;
+    grid-template-areas: 
+        "titulo-cuidadoria  btn-ambientes"
+        "container-cuidadoria container-cuidadoria"
+    ;
+    margin: 80px 10%;
+}
+
+.cuidadoria-ambientes .titulo-cuidadoria {
+    grid-area: titulo-cuidadoria;
+    color: #4a4238;
+    font-size: 2em;
+    font-weight: 500;
+    line-height: 100%;
+    margin-bottom: 30px;
+}
+
+.cuidadoria-ambientes .btn-ambientes {
+    grid-area: btn-ambientes;
+    display: flex;
+    max-width: fit-content;
+    border-bottom: 1px solid #a67c5255;
+    gap: 20px;
+}
+
+.cuidadoria-ambientes .btn-ambientes button {
+    color: #4a4238;
+    background: none;
+    border: none;
+    font-size: 0.8em;
+    padding: 5px;
+    margin: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.8s;
+}
+
+.cuidadoria-ambientes .btn-ambientes button:hover {
+    transform: translateY(-5px);
+}
+
+.cuidadoria-ambientes .container-cuidadoria {
+    display: flex;
+    gap: 30px;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .principal-cuidadoria {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    color: #ffffff;
+    overflow: hidden;
+    transition: 0.8s;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .principal-cuidadoria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.8s;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .principal-cuidadoria:hover img{
+    background-color: #00000047;
+    background-blend-mode: multiply;
+    scale: 1.05;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .principal-cuidadoria .sobre-item {
+    display: none;
+    position: absolute;
+    padding: 40px;
+    transition: 0.8s;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .principal-cuidadoria:hover .sobre-item {
+    display: block;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .principal-cuidadoria .sobre-item span {
+    font-size: 0.7em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .principal-cuidadoria .sobre-item h3 {
+    font-size: 1.5em;
+    line-height: 1.2em;
+    margin-top: 5px;
+}
+
+.cuidadoria-ambientes .container-cuidadoria .item-cuidadoria {
+    background: url(../images/modern\ luxury\ master\ bedroom.png);
+    width: 50%;
+    height: 50%;
+    display: flex;
+    align-items: flex-end;
+    /* color: #ffffff; */
+    overflow: hidden;
+    transition: 0.8s;
+}
